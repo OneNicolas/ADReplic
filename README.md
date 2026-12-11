@@ -3,6 +3,8 @@
 > **Version 0.9.0** — outil portable de diagnostic AD
 >
 > Remplaçant moderne de **Active Directory Replication Status Tool (ARST)** de Microsoft, non maintenu depuis 2014. Application WPF (.NET Framework 4.8) qui audite la santé d'une forêt Active Directory (réplication, DNS, réseau, horloges), sans dépendance externe ni installation, dans un exécutable d'environ 200 Ko.
+>
+> Présentation, captures et téléchargement : **[scopi.fr/logiciels/adreplic](https://scopi.fr/logiciels/adreplic)**
 
 ## Fonctionnalités
 
